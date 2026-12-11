@@ -24,7 +24,7 @@
         "total": 68
       }
     },
-    "timestamp": "2026-12-11T04:46:56.251442+00:00"
+    "timestamp": "2026-12-11T04:47:56.241561+00:00"
   },
   {
     "symbol": "EUR/JPY",
@@ -51,12 +51,12 @@
         "total": 58
       }
     },
-    "timestamp": "2026-12-11T04:46:56.381575+00:00"
+    "timestamp": "2026-12-11T04:47:56.373806+00:00"
   },
   {
     "symbol": "GBP/USD",
     "signal": "ERROR",
     "reasoning": "Fetch failed for GBP/USD (1min): You have run out of API credits for the current minute. 9 API credits were used, with the current limit being 8. Wait for the next minute or consider switching to a higher tier plan at https://twelvedata.com/pricing",
-    "timestamp": "2026-12-11T04:46:56.512996+00:00"
+    "timestamp": "2026-12-11T04:47:56.507309+00:00"
   }
 ]

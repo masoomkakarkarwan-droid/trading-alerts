@@ -1,13 +1,13 @@
 [
   {
     "symbol": "EUR/USD",
-    "signal": "BUY",
-    "score": 78,
-    "reasoning": "Confluence score 78/100 (threshold 75)",
+    "signal": "WAIT",
+    "score": 58,
+    "reasoning": "Below confluence threshold",
     "breakdown": {
       "m15_trend": "bullish",
       "m15_structure_touches": 21,
-      "near_m15_zone": true,
+      "near_m15_zone": false,
       "m5_near_zone": true,
       "m5_trend": "sideways",
       "ema_m15": "ranging",
@@ -16,21 +16,20 @@
       "momentum_body_ratio": 0.88,
       "scores": {
         "m15_trend": 20,
-        "m15_structure": 20,
+        "m15_structure": 0,
         "m5_setup": 20,
         "ema_alignment": 0,
         "m3_confirmation": 8,
         "momentum": 10,
-        "total": 78
+        "total": 58
       }
     },
-    "current_price": 1.0699,
-    "timestamp": "2026-12-17T14:40:56.259339+00:00"
+    "timestamp": "2026-12-17T14:41:56.459569+00:00"
   },
   {
     "symbol": "EUR/JPY",
     "signal": "WAIT",
-    "score": 46,
+    "score": 38,
     "reasoning": "Below confluence threshold",
     "breakdown": {
       "m15_trend": "bearish",
@@ -40,24 +39,24 @@
       "m5_trend": "sideways",
       "ema_m15": "bearish",
       "ema_m5": "ranging",
-      "m3_confirmation_partial": 8,
+      "m3_confirmation_partial": 0,
       "momentum_body_ratio": 0.88,
       "scores": {
         "m15_trend": 20,
         "m15_structure": 0,
         "m5_setup": 0,
         "ema_alignment": 8,
-        "m3_confirmation": 8,
+        "m3_confirmation": 0,
         "momentum": 10,
-        "total": 46
+        "total": 38
       }
     },
-    "timestamp": "2026-12-17T14:40:57.210505+00:00"
+    "timestamp": "2026-12-17T14:41:56.861905+00:00"
   },
   {
     "symbol": "GBP/USD",
     "signal": "ERROR",
     "reasoning": "Fetch failed for GBP/USD (1min): You have run out of API credits for the current minute. 9 API credits were used, with the current limit being 8. Wait for the next minute or consider switching to a higher tier plan at https://twelvedata.com/pricing",
-    "timestamp": "2026-12-17T14:40:57.546057+00:00"
+    "timestamp": "2026-12-17T14:41:57.196108+00:00"
   }
 ]

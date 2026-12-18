@@ -9,7 +9,7 @@
       "m15_structure_touches": 31,
       "near_m15_zone": true,
       "m5_near_zone": false,
-      "m5_trend": "sideways",
+      "m5_trend": "bearish",
       "ema_m15": "bearish",
       "ema_m5": "bearish",
       "m3_confirmation_partial": 8,
@@ -24,7 +24,7 @@
         "total": 58
       }
     },
-    "timestamp": "2026-12-18T08:10:56.414930+00:00"
+    "timestamp": "2026-12-18T08:11:56.090525+00:00"
   },
   {
     "symbol": "EUR/JPY",
@@ -51,12 +51,12 @@
         "total": 50
       }
     },
-    "timestamp": "2026-12-18T08:10:56.774959+00:00"
+    "timestamp": "2026-12-18T08:11:56.485503+00:00"
   },
   {
     "symbol": "GBP/USD",
     "signal": "ERROR",
     "reasoning": "Fetch failed for GBP/USD (1min): You have run out of API credits for the current minute. 9 API credits were used, with the current limit being 8. Wait for the next minute or consider switching to a higher tier plan at https://twelvedata.com/pricing",
-    "timestamp": "2026-12-18T08:10:57.140110+00:00"
+    "timestamp": "2026-12-18T08:11:56.821622+00:00"
   }
 ]

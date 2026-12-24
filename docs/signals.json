@@ -7,7 +7,7 @@
     "breakdown": {
       "m15_trend": "sideways"
     },
-    "timestamp": "2026-12-24T04:58:55.963156+00:00"
+    "timestamp": "2026-12-24T04:59:55.762844+00:00"
   },
   {
     "symbol": "EUR/JPY",
@@ -17,12 +17,12 @@
     "breakdown": {
       "m15_trend": "sideways"
     },
-    "timestamp": "2026-12-24T04:58:56.109905+00:00"
+    "timestamp": "2026-12-24T04:59:55.898532+00:00"
   },
   {
     "symbol": "GBP/USD",
     "signal": "ERROR",
     "reasoning": "Fetch failed for GBP/USD (1min): You have run out of API credits for the current minute. 9 API credits were used, with the current limit being 8. Wait for the next minute or consider switching to a higher tier plan at https://twelvedata.com/pricing",
-    "timestamp": "2026-12-24T04:58:56.237363+00:00"
+    "timestamp": "2026-12-24T04:59:56.019600+00:00"
   }
 ]
